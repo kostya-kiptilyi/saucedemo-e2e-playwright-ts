@@ -1,0 +1,30 @@
+{
+  "name": "saucedemo-e2e-playwright-ts",
+  "version": "1.0.0",
+  "description": "End-to-end tests for Saucedemo e-commerce application using Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:auth": "playwright test tests/auth",
+    "test:products": "playwright test tests/products"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "automation",
+    "testing"
+  ],
+  "author": "Kostya Kiptilyi",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
