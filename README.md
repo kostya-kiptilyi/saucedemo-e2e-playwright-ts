@@ -130,14 +130,6 @@ npm run test:ui
 - **18+** Test Cases
 - **100%** Pass Rate
 
-## Author
-
-**Kostya Kiptilyi**
-- QA Engineer | Automation Specialist
-- Expertise: Playwright, Cypress, TypeScript, Manual QA
-- LinkedIn: [Your LinkedIn URL]
-- GitHub: [Your GitHub URL]
-
 ## License
 
 MIT License - feel free to use this project for learning and reference.
@@ -149,7 +141,8 @@ This is a portfolio project. Feel free to fork and improve!
 ## Author
 
 **Kostya Kiptilyi**  
-QA Engineer | Automation Specialist
+- QA Engineer | Automation Specialist
+- Expertise: Playwright, Cypress, TypeScript, Manual QA
 
 **Expertise:**
 - Playwright
