@@ -17,9 +17,9 @@ export class LoginPage {
    */
   constructor(page: Page) {
     this.page = page;
-    this.userNameInput = page.locator('#user-name');
-    this.passwordInput = page.locator('#password');
-    this.loginBtn = page.locator('#login-button');
+    this.userNameInput = page.locator('[data-test="username"]');
+    this.passwordInput = page.locator('[data-test="password"]');
+    this.loginBtn = page.locator('[data-test="login-button"]');
     this.errorMessage = page.locator('[data-test="error"]');
   }
 

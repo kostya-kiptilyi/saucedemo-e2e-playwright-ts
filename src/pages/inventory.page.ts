@@ -1,8 +1,8 @@
 import {type Locator, type Page} from '@playwright/test';
 
 /**
- * InventoryPage - Page Object Model for products listings
- * Handle product integrations and shopping cart operations
+ * InventoryPage - Page Object Model for products listing
+ * Handles product interactions and shopping cart operations
  */
 export class InventoryPage{
 
@@ -14,10 +14,10 @@ export class InventoryPage{
 
     constructor(page: Page) {
         this.page = page;
-        this.productList = page.locator('.inventory_item');
-        this.cartLink = page.locator('.shopping_cart_link');
-        this.cartBadge = page.locator('.shopping_cart_badge');
-        this.addToCartButtons = page.locator('button[data-test*="add-to-cart"]');
+        this.productList = page.locator('[data-test="inventory-item"]');
+        this.cartLink = page.locator('[data-test="shopping-cart-link"]');
+        this.cartBadge = page.locator('[data-test="shopping-cart-badge"]');
+        this.addToCartButtons = page.locator('button[data-test*="add-to-cart"]'); 
     }
 
     /**

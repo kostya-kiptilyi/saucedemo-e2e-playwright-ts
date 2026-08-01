@@ -24,6 +24,12 @@ export const loginTestData = {
   },
 };
 
+export const checkoutTestData = {
+  firstName: 'John',
+  lastName: 'Doe',
+  postalCode: '12345',
+}
+
 /**
  * Application URLs used across test suite
  */

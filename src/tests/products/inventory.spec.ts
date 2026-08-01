@@ -28,7 +28,7 @@ test.describe('Inventory Tests', () => {
    * Test: Verify all products are displayed on inventory page
    * Expected: Products count is greater than 0
    */
-  test('Should display all products on page', async ({ page }) => {
+  test('should display all products on page', async ({ page }) => {
     const inventoryPage = new InventoryPage(page);
     const productsCount = await inventoryPage.getProductsCount();
     expect(productsCount).toBeGreaterThan(0);
@@ -39,7 +39,7 @@ test.describe('Inventory Tests', () => {
    * Action: Click "Add to cart" button on first product
    * Expected: Cart badge shows 1 item
    */
-  test('Should add product to cart', async ({ page }) => {
+  test('should add product to cart', async ({ page }) => {
     const inventoryPage = new InventoryPage(page);
     await inventoryPage.addFirstProductToCart();
     const cartCount = await inventoryPage.getCartItemsCount();
@@ -51,7 +51,7 @@ test.describe('Inventory Tests', () => {
    * Action: Add product to cart and click cart link
    * Expected: URL changes to cart.html
    */
-  test('Should open shopping cart', async ({ page }) => {
+  test('should open shopping cart', async ({ page }) => {
     const inventoryPage = new InventoryPage(page);
     await inventoryPage.addFirstProductToCart();
     await inventoryPage.openCart();

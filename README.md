@@ -14,18 +14,18 @@ This project demonstrates professional test automation practices including:
 ## Project Structure
 
 src/
-├── pages/ # Page Object Models
-│ ├── login.page.ts
-│ ├── inventory.page.ts
-│ └── checkout.page.ts
-└── data/ # Test data and constants
-└── testData.ts
+├── pages/              # Page Object Models
+│   ├── login.page.ts
+│   ├── inventory.page.ts
+│   └── checkout.page.ts
+└── data/               # Test data and constants
+    └── testData.ts
 
 tests/
-├── auth/ # Authentication tests
-│ └── login.spec.ts
-└── products/ # Product and shopping tests
-└── inventory.spec.ts
+├── auth/               # Authentication tests
+│   └── login.spec.ts
+└── products/           # Product and shopping tests
+    └── inventory.spec.ts
 
 
 ## Prerequisites
@@ -91,6 +91,9 @@ npm run test:ui
 - ✅ Add product to shopping cart
 - ✅ Shopping cart navigation
 
+### Checkout Tests (`tests/checkout/checkout.spec.ts`)
+- ✅ Complete checkout with valid information
+
 ## Page Objects
 
 ### LoginPage (`src/pages/login.page.ts`)
@@ -105,6 +108,14 @@ npm run test:ui
 - `getCartItemsCount()` - Get items count from cart badge
 - `openCart()` - Navigate to shopping cart
 - `isCartBadgeVisible()` - Check if cart badge is visible
+
+### CheckoutPage (`src/pages/checkout.page.ts`)
+Encapsulates all checkout page interactions:
+- `fillCheckoutInfo(firstName, lastName, postalCode)` - Fill checkout form with customer information
+- `clickContinue()` - Click continue button to proceed to order review
+- `clickFinish()` - Click finish button to complete order
+- `isOrderCompleted()` - Verify if order completion message is visible
+- `getCompletionMessage()` - Get completion message text
 
 ## Best Practices
 
