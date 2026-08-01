@@ -48,9 +48,4 @@ test.describe('Complete Checkout Flow', () => {
         expect(isCompleted).toBe(true);
     });
 
-
-
-
-
-
 })
