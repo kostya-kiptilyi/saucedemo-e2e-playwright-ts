@@ -24,8 +24,10 @@ src/
 tests/
 ├── auth/               # Authentication tests
 │   └── login.spec.ts
-└── products/           # Product and shopping tests
-    └── inventory.spec.ts
+├── products/           # Product and shopping tests
+│   └── inventory.spec.ts
+└── checkout/           # Checkout process tests
+    └── checkout.spec.ts
 
 
 ## Prerequisites
